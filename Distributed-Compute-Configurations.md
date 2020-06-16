@@ -19,6 +19,8 @@ Place the default-config.xml in C:\Programs\DC
 ## Compute Node
 There can be many compute nodes per WAT simulation. These nodes receive jobs from the distributed compute grid, compute them, and send results back to the controller node. The compute node is initialized via a batch file (computenode.bat). This launches a compute node that becomes part of the distributed compute grid. When the controller node sends a message to compute a WAT simulation job, the compute node starts an instance of HEC-WAT, checks to see if all of the necessary files are present in the proper locations for the project, computes the job, and reports results or failure of the compute.
 
+Place the default-config.xml in C:\Programs\DC
+
 [Common Issues](https://github.com/HydrologicEngineeringCenter/WAT_Configs/wiki/Common-Compute-Node-Issues)
 
 # Splitting up Jobs with a distributed compute
