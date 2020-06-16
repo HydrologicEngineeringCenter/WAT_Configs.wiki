@@ -7,10 +7,12 @@ The Distributed Compute is broken into two major pieces, the controller node and
 
 ## Controller Node
 There is one controller node per WAT simulation. This node communicates with the distributed compute grid and facilitates assigning jobs to each compute node, presenting progress to the user, and organizing results received from the compute nodes. The user manages the controller node through the HEC-WAT interface.
+
 [Common Issues](https://github.com/HydrologicEngineeringCenter/WAT_Configs/wiki/Common-Controller-Node-Issues)
 
 ## Compute Node
 There can be many compute nodes per WAT simulation. These nodes receive jobs from the distributed compute grid, compute them, and send results back to the controller node. The compute node is initialized via a batch file (computenode.bat). This launches a compute node that becomes part of the distributed compute grid. When the controller node sends a message to compute a WAT simulation job, the compute node starts an instance of HEC-WAT, checks to see if all of the necessary files are present in the proper locations for the project, computes the job, and reports results or failure of the compute.
+
 [Common Issues](https://github.com/HydrologicEngineeringCenter/WAT_Configs/wiki/Common-Compute-Node-Issues)
 
 # Splitting up Jobs with a distributed compute
