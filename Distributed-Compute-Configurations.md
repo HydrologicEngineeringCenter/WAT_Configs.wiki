@@ -5,8 +5,14 @@ HEC-WAT computations with the Flood Risk Analysis computation option created a d
 # The Controller Node and the Compute Nodes
 The Distributed Compute is broken into two major pieces, the controller node and the compute nodes. 
 
+The Controller node and Compute nodes can be downloaded here:
+https://github.com/HydrologicEngineeringCenter/WAT_Configs/tree/DC_Master (Controller)
+https://github.com/HydrologicEngineeringCenter/WAT_Configs/tree/DC_ComputeNode (Compute Node)
+
 ## Controller Node
 There is one controller node per WAT simulation. This node communicates with the distributed compute grid and facilitates assigning jobs to each compute node, presenting progress to the user, and organizing results received from the compute nodes. The user manages the controller node through the HEC-WAT interface.
+
+Place the default-config.xml in C:\Programs\DC
 
 [Common Issues](https://github.com/HydrologicEngineeringCenter/WAT_Configs/wiki/Common-Controller-Node-Issues)
 
