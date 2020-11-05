@@ -33,3 +33,8 @@ at org.apache.ignite.internal.processors.cache.GridCacheAdapter.get(GridCacheAda
 at org.apache.ignite.internal.processors.cache.GridCacheAdapter.get(GridCacheAdapter.java:1378)
 at org.apache.ignite.internal.processors.cache.IgniteCacheProxy.get(IgniteCacheProxy.java:864)
 ... 12 more
+
+-------------------------------------------------------------------------------------------------------------------------------------
+Compute node cannot find WAT
+
+Make sure your WAT_HOME is set to the right directory.  When downloading WAT, the version number may get written out in the folder and conflict with this path name.  
